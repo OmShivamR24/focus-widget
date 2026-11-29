@@ -1,3 +1,14 @@
+## Part of the Win-Widgets Cooperative Suite
+
+All widgets in this suite share the **Win32 Spatial Cooperative Stacking Engine** (`EnumWindows` + `GetWindowRect`), allowing them to run simultaneously and stack vertically in the bottom-right corner without overlapping each other or third-party desktop overlays.
+
+| Widget | Purpose | Footprint | Repository |
+| :--- | :--- | :--- | :--- |
+| **Win-Resources-Widget** | Live RAM, CPU, Network Speed (`DL/UL`), Ping & Top Processes | ~15 MB RAM | [View Repo](https://github.com) |
+| **Win-Stay-Awake-Widget** | One-tap Caffeine toggle (`SetThreadExecutionState`) to prevent sleep/dimming | ~12 MB RAM | [View Repo](https://github.com) |
+| **Win-Pomodoro-Widget** | Minimalist `25:00` Focus & `5m/15m` Break countdown timer pill | ~12 MB RAM | [View Repo](https://github.com) |
+
+
 # Win-Pomodoro-Widget
 
 A minimalist, distraction-free **Pomodoro & Focus Timer widget for Windows 11 and Windows 10**. Built purely with PowerShell and native Win32 APIs (`user32.dll` & `gdi32.dll`), it floats cleanly in the bottom-right corner of your screen with **~12 MB RAM**, **zero Electron bloat**, and automatic collision avoidance with other desktop widgets.
